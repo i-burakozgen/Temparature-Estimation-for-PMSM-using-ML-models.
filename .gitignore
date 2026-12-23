@@ -1,0 +1,22 @@
+# data and large generated files (download / regenerate instead)
+data/*
+!data/README.md
+
+
+*.npz
+*.keras
+*.tflite
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# STM32CubeIDE build output
+firmware/**/Debug/
+firmware/**/Release/
+firmware/**/.settings/
+
+# macOS / Office
+.DS_Store
+~$*
